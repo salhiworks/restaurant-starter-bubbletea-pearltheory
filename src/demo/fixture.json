@@ -1,0 +1,2313 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Los_Angeles",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 14,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 23,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 22,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 23,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 21,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "90964e59-3a97-474f-8f38-04c0136235e7",
+        "name": "Brown sugar",
+        "items": [
+          {
+            "id": "f7d5205e-2292-46b5-aff4-800c26bdfc67",
+            "name": "Brown sugar",
+            "image": "photos/brown-sugar-milk.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9c4ab89c-2f6b-4e1f-bfe8-c3fb3452f92f",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "0eb895a8-7b68-43fb-8c5b-b42940fad1e9"
+            ],
+            "variants": [
+              {
+                "id": "89ee3ae7-6498-4707-a3b3-fd0ceabb693f",
+                "name": "Regular",
+                "price": 625,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f39c0ff2-2d70-4218-948f-4b65ac0e670a",
+                "name": "Large",
+                "price": 725,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.661Z",
+            "categoryId": "90964e59-3a97-474f-8f38-04c0136235e7",
+            "description": "Cold milk, dark syrup, warm pearls. No tea in this one, and no caffeine.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0e356862-06db-4474-a03f-bd3a814c16ce",
+            "name": "Brown sugar oolong",
+            "image": "photos/brown-sugar-oolong.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9c4ab89c-2f6b-4e1f-bfe8-c3fb3452f92f",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "0eb895a8-7b68-43fb-8c5b-b42940fad1e9"
+            ],
+            "variants": [
+              {
+                "id": "ecbc1a7a-bcf3-425d-b215-4e32ebd1f417",
+                "name": "Regular",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "286c99ea-6c95-4804-9e28-9062d7f73d9b",
+                "name": "Large",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.675Z",
+            "categoryId": "90964e59-3a97-474f-8f38-04c0136235e7",
+            "description": "Roasted oolong poured on last, so it sinks through the milk. Has caffeine.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "af4f3468-8e42-453c-b388-2b9b8b28a00a",
+            "name": "Brown sugar cocoa",
+            "image": "photos/brown-sugar-cocoa.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "9c4ab89c-2f6b-4e1f-bfe8-c3fb3452f92f",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "0eb895a8-7b68-43fb-8c5b-b42940fad1e9"
+            ],
+            "variants": [
+              {
+                "id": "7163f8d7-62c7-491a-9e5a-e7029dc2c9ae",
+                "name": "Regular",
+                "price": 675,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "131bf586-de83-45f1-9786-08aa91c21cec",
+                "name": "Large",
+                "price": 775,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.681Z",
+            "categoryId": "90964e59-3a97-474f-8f38-04c0136235e7",
+            "description": "Dark cocoa milk under the same stripes. A little caffeine, from the cocoa.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:24:03.634Z",
+        "description": "Warm pearls straight from the syrup, then ice-cold milk. The stripes last about five minutes."
+      },
+      {
+        "id": "486f542c-3b4b-44c7-aff4-f7d7dd1c95d4",
+        "name": "Milk tea",
+        "items": [
+          {
+            "id": "2040c570-57ec-45f3-9c78-d1894967176d",
+            "name": "Pearl milk tea",
+            "image": "photos/pearl-milk-tea.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "0eb895a8-7b68-43fb-8c5b-b42940fad1e9"
+            ],
+            "variants": [
+              {
+                "id": "8fb61b34-a3d7-4fc5-a206-49920934f877",
+                "name": "Regular",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e286a47c-5b7b-4c20-a717-969cd29ab592",
+                "name": "Large",
+                "price": 675,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.688Z",
+            "categoryId": "486f542c-3b4b-44c7-aff4-f7d7dd1c95d4",
+            "description": "Black tea, milk, pearls. The one everything else is measured against.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a290c4f7-582d-4513-8653-f70fb2aefd58",
+            "name": "Jasmine milk tea",
+            "image": "photos/jasmine-milk-tea.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "231c03fd-7d84-4c83-b949-266764d15532",
+                "name": "Regular",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "c598dadb-e158-48a9-bf76-8687b8bfc305",
+                "name": "Large",
+                "price": 675,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.694Z",
+            "categoryId": "486f542c-3b4b-44c7-aff4-f7d7dd1c95d4",
+            "description": "Green tea scented with jasmine. Light, floral, clean at the end.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "572f15eb-3d71-4544-afb1-cf631e049678",
+            "name": "Roasted oolong",
+            "image": "photos/roasted-oolong-milk-tea.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "5f035a91-2fe0-4d94-a7fe-f919947cda09",
+                "name": "Regular",
+                "price": 595,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "322a0502-da35-4bf1-8572-7d38d7e3279a",
+                "name": "Large",
+                "price": 695,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.701Z",
+            "categoryId": "486f542c-3b4b-44c7-aff4-f7d7dd1c95d4",
+            "description": "Toasty and almost bitter, like the crust of good bread.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b8e32232-1e10-45a4-ad74-38529e5ad833",
+            "name": "Thai tea",
+            "image": "photos/thai-tea.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "e082ec3a-0e0b-4c59-98c0-d323383ade92",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "a87343cc-23a0-42dc-ac13-dcae7f1eece2",
+                "name": "Regular",
+                "price": 595,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "67186ac5-bbe3-45b5-b0ff-a87199925e13",
+                "name": "Large",
+                "price": 695,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.707Z",
+            "categoryId": "486f542c-3b4b-44c7-aff4-f7d7dd1c95d4",
+            "description": "Orange, sweet and spiced, with evaporated milk poured over the top.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:24:03.639Z",
+        "description": "Tea brewed strong every hour, so the milk has something to push against. All of these have caffeine."
+      },
+      {
+        "id": "fab67f06-db02-4e83-8bc8-d81f194a5416",
+        "name": "Fruit tea",
+        "items": [
+          {
+            "id": "b667b217-bc51-4577-b66e-05a23f9704fd",
+            "name": "Passion fruit",
+            "image": "photos/passion-fruit-green.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "233e7c96-bf17-4902-8fc9-db6dda7f9fd4",
+                "name": "Regular",
+                "price": 625,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "80731f57-4a6e-4529-8d42-91b29c94c10c",
+                "name": "Large",
+                "price": 725,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.713Z",
+            "categoryId": "fab67f06-db02-4e83-8bc8-d81f194a5416",
+            "description": "Green tea with a whole passion fruit, seeds and all. Has caffeine.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5f98cf63-e53c-4938-9749-2c053b037afb",
+            "name": "Peach oolong",
+            "image": "photos/peach-oolong.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "edfd7985-6056-430a-b337-41474dcd49b8",
+                "name": "Regular",
+                "price": 625,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "a17fb11d-65c6-4863-ba5c-f67205b753ee",
+                "name": "Large",
+                "price": 725,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.719Z",
+            "categoryId": "fab67f06-db02-4e83-8bc8-d81f194a5416",
+            "description": "Golden oolong and slices of ripe peach. Has caffeine.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c385578f-8aa5-478c-a4e8-bd3214675ca7",
+            "name": "Pink grapefruit",
+            "image": "photos/grapefruit-green.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "33d7dc29-a9b2-4a7d-aaf9-c6b0a448df6a",
+                "name": "Regular",
+                "price": 625,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7c2ce0a2-a142-4699-8ab7-e247a8395e94",
+                "name": "Large",
+                "price": 725,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.725Z",
+            "categoryId": "fab67f06-db02-4e83-8bc8-d81f194a5416",
+            "description": "Green tea and ruby grapefruit, pith off, pulp in. Has caffeine.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c5c1f593-16f9-4b9b-8c32-857ee4882fc6",
+            "name": "Winter melon",
+            "image": "photos/winter-melon-lemon.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "1a0fe52c-6447-4823-99b5-c2579aa77501",
+                "name": "Regular",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8400a12a-9e02-43ea-a2bd-e2bdd6f72f82",
+                "name": "Large",
+                "price": 675,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T05:24:03.830Z",
+            "categoryId": "fab67f06-db02-4e83-8bc8-d81f194a5416",
+            "description": "Winter melon cooked down until it tastes like caramel, with lemon. No tea, no caffeine.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:24:03.643Z",
+        "description": "Cold tea, real fruit, no milk."
+      },
+      {
+        "id": "8a3e28f1-ca30-486f-8c1e-ee7a23897566",
+        "name": "Matcha & taro",
+        "items": [
+          {
+            "id": "21edf50c-b677-4a07-952e-d968637d8c2b",
+            "name": "Berry matcha",
+            "image": "photos/berry-matcha.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "fd459481-a634-48ce-9fb4-dd2e2726a2eb",
+                "name": "Regular",
+                "price": 725,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8978e53a-d5bb-40b4-a2ef-0d3916cafd1c",
+                "name": "Large",
+                "price": 825,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.736Z",
+            "categoryId": "8a3e28f1-ca30-486f-8c1e-ee7a23897566",
+            "description": "Crushed strawberry, cold milk, matcha poured last. Has caffeine.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3e77b7de-cc52-4c28-a14d-57618c1409e1",
+            "name": "Matcha milk",
+            "image": "photos/matcha-milk.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "e55884a5-9a2e-4c9c-b904-40a81c0e70e0",
+                "name": "Regular",
+                "price": 675,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d8f44fb8-1469-4446-bf9d-9edea9465da6",
+                "name": "Large",
+                "price": 775,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.742Z",
+            "categoryId": "8a3e28f1-ca30-486f-8c1e-ee7a23897566",
+            "description": "Two spoons of matcha whisked with water, then milk. Nothing else. Has caffeine.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6fe15948-3465-47b7-b104-db40c53abead",
+            "name": "Taro milk",
+            "image": "photos/taro-milk.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "b4e698c5-fc80-4a80-ae5f-a9194dbaad53",
+                "name": "Regular",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ecb13764-ba80-4b95-a947-a81dd6009871",
+                "name": "Large",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.748Z",
+            "categoryId": "8a3e28f1-ca30-486f-8c1e-ee7a23897566",
+            "description": "Steamed taro, mashed and smeared up the wall of the cup. No tea, no caffeine.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:24:03.646Z",
+        "description": "Whisked to order, mashed by hand."
+      },
+      {
+        "id": "663e5cc1-b9d8-4c83-b0f7-5be6af74a4a1",
+        "name": "Cheese foam",
+        "items": [
+          {
+            "id": "664402ec-f06e-4e8d-bdcd-4ac99d51889f",
+            "name": "Cheese foam black",
+            "image": "photos/cheese-black.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "314bb138-40e1-4c44-9091-6c3e753739c0"
+            ],
+            "variants": [
+              {
+                "id": "d00e8db0-0b38-4d9b-b6a8-a708a4f2abc2",
+                "name": "Regular",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "c57e2550-c4e3-4bb9-80e6-d4b90a976665",
+                "name": "Large",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.754Z",
+            "categoryId": "663e5cc1-b9d8-4c83-b0f7-5be6af74a4a1",
+            "description": "Black tea, very cold, under salted foam and cocoa. Has caffeine.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2aade9f3-8ed0-4b41-b6cc-68f422deffdc",
+            "name": "Cheese foam jasmine",
+            "image": "photos/cheese-jasmine.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+              "314bb138-40e1-4c44-9091-6c3e753739c0"
+            ],
+            "variants": [
+              {
+                "id": "76edafd9-a1ee-4c63-b81f-8f34dbda8b37",
+                "name": "Regular",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e264e92d-e594-4239-b729-2791bb0b3de4",
+                "name": "Large",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.759Z",
+            "categoryId": "663e5cc1-b9d8-4c83-b0f7-5be6af74a4a1",
+            "description": "Jasmine green tea under salted foam and matcha. Has caffeine.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a72535e7-ec59-4311-970c-68cf45ca4e76",
+            "name": "Cheese foam strawberry",
+            "image": "photos/cheese-strawberry.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "314bb138-40e1-4c44-9091-6c3e753739c0"
+            ],
+            "variants": [
+              {
+                "id": "b7bb7267-d2d2-490e-9804-a7d965139031",
+                "name": "Regular",
+                "price": 725,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "4b89b64f-e81a-4aff-9f26-e480852538c5",
+                "name": "Large",
+                "price": 825,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.765Z",
+            "categoryId": "663e5cc1-b9d8-4c83-b0f7-5be6af74a4a1",
+            "description": "Blended strawberry under salted foam. No tea, no caffeine.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:24:03.650Z",
+        "description": "Cream cheese, cream and salt, whipped until it sits. Drink through it, not with a straw."
+      },
+      {
+        "id": "05f7ecca-6e9f-42dc-923d-aa5e675aba83",
+        "name": "Slush",
+        "items": [
+          {
+            "id": "99a91f69-7f27-45e2-830f-662dfe021eaa",
+            "name": "Mango slush",
+            "image": "photos/mango-slush.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "f3bbf8a2-f6c2-46c8-b6af-503297377a68",
+                "name": "Regular",
+                "price": 675,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f53fa527-dffa-4716-b12d-339f931e9a84",
+                "name": "Large",
+                "price": 775,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.770Z",
+            "categoryId": "05f7ecca-6e9f-42dc-923d-aa5e675aba83",
+            "description": "Two mangoes to a cup, and more cut into the bottom.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6d7616cf-3a60-4d21-832d-34c9c410f2f2",
+            "name": "Watermelon slush",
+            "image": "photos/watermelon-slush.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "2118cd13-026d-4c8a-b480-6a56e5542f82",
+                "name": "Regular",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "0299ee76-4b1d-4250-91b6-b69c35b9c618",
+                "name": "Large",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.775Z",
+            "categoryId": "05f7ecca-6e9f-42dc-923d-aa5e675aba83",
+            "description": "Watermelon, ice and a pinch of salt.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ab5daf04-9b29-4db5-8883-d630f3a132a1",
+            "name": "Kumquat lime slush",
+            "image": "photos/kumquat-lime-slush.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+              "bbb1af90-9f76-401c-bc3a-0c71203afc25"
+            ],
+            "variants": [
+              {
+                "id": "00f8ef59-2d18-4ee8-8138-c163223c6030",
+                "name": "Regular",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ad96ce7d-5750-4e16-9bb6-0a75c3adc7d8",
+                "name": "Large",
+                "price": 750,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.781Z",
+            "categoryId": "05f7ecca-6e9f-42dc-923d-aa5e675aba83",
+            "description": "Whole kumquats and lime, sharp enough to wake you up.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:24:03.654Z",
+        "description": "Whole fruit and ice. No tea, no caffeine."
+      },
+      {
+        "id": "b4fe94eb-dff2-411e-81c4-44af0a23db5c",
+        "name": "Snacks",
+        "items": [
+          {
+            "id": "9b1915b1-9a25-4f53-9c3a-5ca5677d46fb",
+            "name": "Popcorn chicken",
+            "image": "photos/popcorn-chicken.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "5abf9443-2818-4573-b044-f054cb660f0a"
+            ],
+            "variants": [
+              {
+                "id": "508c2576-9870-4f44-b85e-3d95c49bff4f",
+                "name": "For one",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "89ff3a0d-d458-4020-a7ba-7713a9285183",
+                "name": "To share",
+                "price": 1450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.786Z",
+            "categoryId": "b4fe94eb-dff2-411e-81c4-44af0a23db5c",
+            "description": "Thigh meat in sweet potato starch, fried twice, with basil that shatters.",
+            "dietaryTags": [],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "79948b61-5f05-41f4-ac34-ed1cf4ee8d4b",
+            "name": "Egg waffle",
+            "image": "photos/egg-waffle.png",
+            "price": 795,
+            "visible": true,
+            "groupIds": [
+              "6006b80b-aadf-4450-992f-b81e4f44bfdb"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.791Z",
+            "categoryId": "b4fe94eb-dff2-411e-81c4-44af0a23db5c",
+            "description": "Crisp between the bubbles, soft inside them. Made when you order.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "bbf335a0-e354-4307-be3c-716aae7c7dfc",
+            "name": "Mochi trio",
+            "image": "photos/mochi.png",
+            "price": 675,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.796Z",
+            "categoryId": "b4fe94eb-dff2-411e-81c4-44af0a23db5c",
+            "description": "Black sesame, peanut and taro. One of each.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "fd74fc06-2d65-4f64-962d-caddc4d308da",
+            "name": "Sweet potato fries",
+            "image": "photos/sweet-potato-fries.png",
+            "price": 625,
+            "visible": true,
+            "groupIds": [
+              "a1929bb3-9b45-49a9-b926-65e95909d47e"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:24:03.800Z",
+            "categoryId": "b4fe94eb-dff2-411e-81c4-44af0a23db5c",
+            "description": "Dusted with sour plum powder while they are hot.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 24,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:24:03.657Z",
+        "description": "Something to chew between chews."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 15,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T08:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "9c4ab89c-2f6b-4e1f-bfe8-c3fb3452f92f",
+        "max": 1,
+        "min": 1,
+        "name": "Brown sugar",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "3ae9c9fd-2954-441f-9a2c-1ef522ea7e97",
+            "name": "Lightest",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "180631e5-4148-4206-bb9b-8a2b9620fa8d",
+            "name": "Light",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4321b093-2336-4704-8062-124bf326478b",
+            "name": "Regular",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a1d903c8-5913-4570-9397-3353316ab4b8",
+            "name": "Heavy",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f6248f53-017b-45fd-ad05-dc3bd3944c20",
+            "name": "Heaviest",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.586Z",
+        "description": "How much syrup goes down the wall of the cup."
+      },
+      {
+        "id": "a1929bb3-9b45-49a9-b926-65e95909d47e",
+        "max": 1,
+        "min": 0,
+        "name": "Dip",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "356d23b1-b233-4040-a9e5-bf773c3689d6",
+            "name": "Plum ketchup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a983c463-0cdf-4725-b82d-e9e4f6b30141",
+            "name": "Garlic mayonnaise (contains eggs)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.630Z",
+        "description": ""
+      },
+      {
+        "id": "5abf9443-2818-4573-b044-f054cb660f0a",
+        "max": 1,
+        "min": 1,
+        "name": "Heat",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "94b8b388-ed02-4a78-82a4-53c4900e8302",
+            "name": "None",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d94df41a-111d-4fb3-bf76-c2436c61bdd9",
+            "name": "A little",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0b30a155-b0b2-4a29-86d7-56bcc89840c7",
+            "name": "Medium",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d6df34ab-a4a5-4d4f-be23-399457c4b927",
+            "name": "Hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.621Z",
+        "description": "White pepper and chili, shaken on at the end."
+      },
+      {
+        "id": "3b9d9bda-131f-4dc6-96a0-7a77e3799f5a",
+        "max": 1,
+        "min": 1,
+        "name": "Ice",
+        "usedBy": 16,
+        "options": [
+          {
+            "id": "8832f328-3c5a-4af3-8261-07a64b9da597",
+            "name": "None",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "80b40fd2-1fdf-4d83-b797-6e5fb4b0580f",
+            "name": "A little",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b7294862-53be-4982-a157-c365fef1abf3",
+            "name": "Half",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "50b52add-cf11-40e7-ba95-57b01d010a1a",
+            "name": "Regular",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "fe29addc-3bd7-4c6d-8f69-dd2c6525c85f",
+            "name": "Extra",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.591Z",
+        "description": "Less ice means more drink, for the same price."
+      },
+      {
+        "id": "672ff8bf-bc4a-4b2e-a801-563fcef1fbf2",
+        "max": 1,
+        "min": 1,
+        "name": "Milk",
+        "usedBy": 9,
+        "options": [
+          {
+            "id": "fa537dda-7143-45ef-90cf-e6522832235b",
+            "name": "Whole milk",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4795cb23-78a7-4b6b-bc00-6e13637d50cf",
+            "name": "Oat milk (may contain wheat)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2ac366a5-5c41-4995-bce9-1aa5e0539d21",
+            "name": "Soy milk (contains soy)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a0bd4137-40e8-40bc-8280-1e7cb21b1a98",
+            "name": "Almond milk (contains tree nuts)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.596Z",
+        "description": "Each one names what it brings."
+      },
+      {
+        "id": "e082ec3a-0e0b-4c59-98c0-d323383ade92",
+        "max": 1,
+        "min": 1,
+        "name": "Milk",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "da8dc8c1-f0c8-44d0-af79-c0a51d9c204c",
+            "name": "Evaporated milk",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "939cf599-3d20-496a-8344-6c90ef3df03f",
+            "name": "Oat milk (may contain wheat)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7c10252f-e457-474d-b1df-668bf19dfb58",
+            "name": "Soy milk (contains soy)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "100a7298-9b4f-4881-b617-2ee0ca840bc8",
+            "name": "Almond milk (contains tree nuts)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.601Z",
+        "description": "Each one names what it brings."
+      },
+      {
+        "id": "04ab4816-14db-49b3-8ca5-c9d2d65302b8",
+        "max": 1,
+        "min": 1,
+        "name": "Sweetness",
+        "usedBy": 17,
+        "options": [
+          {
+            "id": "86fdd785-6db4-4b49-88d6-3669b4458c8b",
+            "name": "0%",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "dd44868f-4e54-40c5-85cd-077c99081eb8",
+            "name": "25%",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5d73f407-58c8-49db-ab10-dff77ab8bf8e",
+            "name": "50%",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "41ed468d-0bee-4955-a272-dd0ee3122389",
+            "name": "75%",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d43b556e-dc70-4c15-b62f-0ef48ba4d7e6",
+            "name": "100%",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.577Z",
+        "description": "100% is the recipe. Fruit and milk keep a little of their own at 0%."
+      },
+      {
+        "id": "0eb895a8-7b68-43fb-8c5b-b42940fad1e9",
+        "max": 3,
+        "min": 0,
+        "name": "Toppings",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "16570ee1-99cf-4725-a80b-456c442b4ccc",
+            "name": "More tapioca pearls",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "eb527076-cef1-44b8-8b2d-cf5fbef91017",
+            "name": "Crystal boba",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "32016f84-f9b7-4da8-ae20-3eed83dff1ea",
+            "name": "Grass jelly",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "798eed97-c84e-41fb-a51d-0c5fac0666bf",
+            "name": "Lychee jelly",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3ec68fdd-6d6d-4c3a-be53-d217f0b117a1",
+            "name": "Egg pudding (contains milk and eggs)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "470ed2d8-e84c-44cf-b8d7-3cbd53d88046",
+            "name": "Sweet red beans",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9c524877-deba-4f08-8024-fc981119b2f5",
+            "name": "Cheese foam (contains milk)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 125,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.611Z",
+        "description": "Tapioca pearls are already in. These go on top of them."
+      },
+      {
+        "id": "314bb138-40e1-4c44-9091-6c3e753739c0",
+        "max": 3,
+        "min": 0,
+        "name": "Toppings",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "764dad7b-dc54-4a0a-8bbd-c0f7aa9edc93",
+            "name": "Tapioca pearls",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "440b57b5-06b6-410a-90eb-e87a12380cd5",
+            "name": "Crystal boba",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e9c95a26-2a9b-4c92-b0c6-793aba2dd3f2",
+            "name": "Grass jelly",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "724e6e10-6214-41d3-af4f-ec0070b31470",
+            "name": "Lychee jelly",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "928fe1ff-95df-4ffb-bdc2-f6eb3759881e",
+            "name": "Egg pudding (contains milk and eggs)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8917d962-f36d-47dc-9a29-b17018e7e049",
+            "name": "Sweet red beans",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.616Z",
+        "description": "They go in first, from the bottom up."
+      },
+      {
+        "id": "bbb1af90-9f76-401c-bc3a-0c71203afc25",
+        "max": 3,
+        "min": 0,
+        "name": "Toppings",
+        "usedBy": 13,
+        "options": [
+          {
+            "id": "b3d39f8f-fcc1-484d-911f-6821f9d67b4b",
+            "name": "Tapioca pearls",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9a308060-2b3f-4165-9cd2-4686452c8628",
+            "name": "Crystal boba",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "614dbee5-ea43-44fe-9250-1c061840b74a",
+            "name": "Grass jelly",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "174a786f-61e3-4de8-8021-85f1ad6e736f",
+            "name": "Lychee jelly",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0c3ef6a8-e417-4ae3-8003-935f54fca8f8",
+            "name": "Egg pudding (contains milk and eggs)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5bfb18a4-ab33-4f42-b174-e0b7a9093ac4",
+            "name": "Sweet red beans",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a10baeb1-953d-44bf-bba9-43e893f69816",
+            "name": "Cheese foam (contains milk)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 125,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.605Z",
+        "description": "They go in first, from the bottom up."
+      },
+      {
+        "id": "6006b80b-aadf-4450-992f-b81e4f44bfdb",
+        "max": 2,
+        "min": 0,
+        "name": "With it",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "faaec447-fcd8-41f5-9bb3-f4fbb1b88a00",
+            "name": "Brown sugar syrup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6a66f6db-a091-4ed5-a605-b4c14b6fcc71",
+            "name": "Condensed milk (contains milk)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2a92cdf7-3c74-4d27-9f4f-66bbd01d7398",
+            "name": "Vanilla soft serve (contains milk)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 225,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.626Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Pearl Theory",
+    "phone": "+19495550142",
+    "email": "hello@pearl-theory.example",
+    "addressLine1": "1180 Tessera Walk",
+    "addressLine2": "Suite 4",
+    "locality": "Irvine",
+    "region": "CA",
+    "postcode": "92618",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Los_Angeles",
+    "taxMode": "exclusive",
+    "taxRatePpm": 77500,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 10,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 35,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 5,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 1
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 2
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 3
+        },
+        {
+          "opens": "11:00",
+          "closes": "22:00",
+          "weekday": 4
+        },
+        {
+          "opens": "11:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "10:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "10:00",
+          "closes": "22:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "46304a4f-cf4c-4f8a-beb5-f953c7a343ec",
+        "fee": 299,
+        "name": "Great Park & Portola Springs",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 4000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T05:24:03.536Z"
+      },
+      {
+        "id": "b3a806e2-fe85-49eb-804a-d3566e1e9bac",
+        "fee": 399,
+        "name": "Woodbridge",
+        "active": true,
+        "minimum": 1800,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "92604"
+          },
+          {
+            "match": "exact",
+            "postcode": "92614"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.543Z"
+      },
+      {
+        "id": "ec844e7d-ea49-4415-9ef6-97db3268fec8",
+        "fee": 599,
+        "name": "University Park & Turtle Rock",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "92603"
+          },
+          {
+            "match": "exact",
+            "postcode": "92612"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.550Z"
+      },
+      {
+        "id": "c6da847a-fb9e-4a36-94bf-daddc1533016",
+        "fee": 799,
+        "name": "Tustin",
+        "active": false,
+        "minimum": 4000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "92780"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:24:03.557Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

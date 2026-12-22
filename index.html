@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Pearl Theory — bubble tea on Tessera Walk, Irvine</title>
+    <meta name="description" content="Brown sugar milk with warm pearls, milk teas, fruit teas, matcha and slush in Irvine. Choose sweetness, ice and toppings, then pick it up or have it delivered.">
+    <meta name="theme-color" content="#bb9ff5">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pearl Theory">
+    <meta property="og:title" content="Pearl Theory — it has to be Q">
+    <meta property="og:description" content="Bubble tea in Irvine, with pearls cooked all day in small pots. Pickup and delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A tall clear cup of brown sugar milk with dark stripes, between the words Brown and sugar on a lilac wall, with loose tapioca pearls piled around it">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The first drink in the big cup is the largest picture: fetch it first. Its sizes equal CUP_SIZES in src/site/Hero.tsx. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/brown-sugar-milk.1120w.avif" imagesrcset="/photos/brown-sugar-milk.160w.avif 160w, /photos/brown-sugar-milk.280w.avif 280w, /photos/brown-sugar-milk.440w.avif 440w, /photos/brown-sugar-milk.680w.avif 680w, /photos/brown-sugar-milk.1120w.avif 1120w" imagesizes="(max-aspect-ratio: 1/1) min(82vw, 38vh), min(calc(59.5vh - 42px), 36vw)" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Pearl Theory",
+        "servesCuisine": ["Bubble tea", "Taiwanese snacks"],
+        "telephone": "+1-949-555-0142",
+        "email": "hello@pearl-theory.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1180 Tessera Walk, Suite 4",
+          "addressLocality": "Irvine",
+          "addressRegion": "CA",
+          "postalCode": "92618",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

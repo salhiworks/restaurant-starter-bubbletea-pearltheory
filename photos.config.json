@@ -1,0 +1,580 @@
+{
+  "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/bubbletea-pearltheory (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real shop replaces them with its own.",
+  "photos": [
+    {
+      "name": "brown-sugar-milk",
+      "master": "generated/brown-sugar-milk",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A tall clear cup of cold milk with dark brown sugar running down the inside in tiger stripes over a bed of black tapioca pearls"
+    },
+    {
+      "name": "berry-matcha",
+      "master": "generated/berry-matcha",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup in three layers: crushed strawberry, white milk and green matcha sinking into it"
+    },
+    {
+      "name": "mango-slush",
+      "master": "generated/mango-slush",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of frosty golden mango slush with mango cubes at the bottom"
+    },
+    {
+      "name": "taro-milk",
+      "master": "generated/taro-milk",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of white milk streaked with violet mashed taro"
+    },
+    {
+      "name": "peach-oolong",
+      "master": "generated/peach-oolong",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of golden oolong iced tea with ice and slices of ripe peach"
+    },
+    {
+      "name": "pearl-milk-tea",
+      "master": "generated/pearl-milk-tea",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of black milk tea with milk clouding down through it to a bed of tapioca pearls"
+    },
+    {
+      "name": "empty",
+      "master": "generated/empty",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "An empty clear cup"
+    },
+    {
+      "name": "pearl-strip",
+      "master": "generated/pearl-strip",
+      "ratio": "6:1",
+      "width": 1152,
+      "widths": [
+        768,
+        1152
+      ],
+      "alpha": true,
+      "pad": 0,
+      "alt": "Six single black tapioca pearls"
+    },
+    {
+      "name": "syrup",
+      "master": "generated/syrup",
+      "ratio": "16:9",
+      "width": 1920,
+      "widths": [
+        640,
+        1080,
+        1920
+      ],
+      "avif": true,
+      "position": "centre",
+      "alt": "Black tapioca pearls simmering in glossy brown sugar syrup"
+    },
+    {
+      "name": "brown-sugar-cocoa",
+      "master": "generated/brown-sugar-cocoa",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of cocoa milk with brown sugar stripes over black tapioca pearls"
+    },
+    {
+      "name": "brown-sugar-oolong",
+      "master": "generated/brown-sugar-oolong",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup with dark oolong tea sinking into white milk over black tapioca pearls"
+    },
+    {
+      "name": "jasmine-milk-tea",
+      "master": "generated/jasmine-milk-tea",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of pale jasmine milk tea with ice and ribbons of milk"
+    },
+    {
+      "name": "roasted-oolong-milk-tea",
+      "master": "generated/roasted-oolong-milk-tea",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of caramel-brown roasted oolong milk tea marbled with milk"
+    },
+    {
+      "name": "thai-tea",
+      "master": "generated/thai-tea",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of bright orange Thai tea over crushed ice with evaporated milk falling through it"
+    },
+    {
+      "name": "passion-fruit-green",
+      "master": "generated/passion-fruit-green",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of green iced tea with passion fruit seeds and half a passion fruit against the wall"
+    },
+    {
+      "name": "grapefruit-green",
+      "master": "generated/grapefruit-green",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of pink iced tea with ice and slices of ruby grapefruit"
+    },
+    {
+      "name": "winter-melon-lemon",
+      "master": "generated/winter-melon-lemon",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of amber winter melon drink with ice and lemon slices"
+    },
+    {
+      "name": "matcha-milk",
+      "master": "generated/matcha-milk",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of white milk with deep green matcha sinking through it"
+    },
+    {
+      "name": "cheese-black",
+      "master": "generated/cheese-black",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of dark black iced tea under a thick layer of cheese foam dusted with cocoa"
+    },
+    {
+      "name": "cheese-jasmine",
+      "master": "generated/cheese-jasmine",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of pale jasmine iced tea with ice under a thick layer of cheese foam dusted with matcha"
+    },
+    {
+      "name": "cheese-strawberry",
+      "master": "generated/cheese-strawberry",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of blended strawberry under a thick layer of cheese foam"
+    },
+    {
+      "name": "watermelon-slush",
+      "master": "generated/watermelon-slush",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of frosty red watermelon slush with cubes and a few black seeds"
+    },
+    {
+      "name": "kumquat-lime-slush",
+      "master": "generated/kumquat-lime-slush",
+      "ratio": "1121:1884",
+      "width": 1120,
+      "widths": [
+        160,
+        280,
+        440,
+        680,
+        1120
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "A clear cup of pale green lime ice with kumquat halves and lime slices"
+    },
+    {
+      "name": "top-pearls",
+      "master": "generated/top-pearls",
+      "ratio": "1121:1884",
+      "width": 672,
+      "widths": [
+        280,
+        440,
+        672
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "Tapioca pearls packed against the wall of a cup"
+    },
+    {
+      "name": "top-crystal",
+      "master": "generated/top-crystal",
+      "ratio": "1121:1884",
+      "width": 672,
+      "widths": [
+        280,
+        440,
+        672
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "Crystal boba packed against the wall of a cup"
+    },
+    {
+      "name": "top-grass",
+      "master": "generated/top-grass",
+      "ratio": "1121:1884",
+      "width": 672,
+      "widths": [
+        280,
+        440,
+        672
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "Cubes of grass jelly packed against the wall of a cup"
+    },
+    {
+      "name": "top-pudding",
+      "master": "generated/top-pudding",
+      "ratio": "1121:1884",
+      "width": 672,
+      "widths": [
+        280,
+        440,
+        672
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "Pieces of egg pudding packed against the wall of a cup"
+    },
+    {
+      "name": "top-lychee",
+      "master": "generated/top-lychee",
+      "ratio": "1121:1884",
+      "width": 672,
+      "widths": [
+        280,
+        440,
+        672
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "Strips of lychee jelly packed against the wall of a cup"
+    },
+    {
+      "name": "top-redbean",
+      "master": "generated/top-redbean",
+      "ratio": "1121:1884",
+      "width": 672,
+      "widths": [
+        280,
+        440,
+        672
+      ],
+      "avif": true,
+      "alpha": true,
+      "pad": 0,
+      "alt": "Sweet red beans packed against the wall of a cup"
+    },
+    {
+      "name": "popcorn-chicken",
+      "master": "generated/popcorn-chicken",
+      "ratio": "3:2",
+      "width": 1440,
+      "widths": [
+        240,
+        480,
+        820,
+        1440
+      ],
+      "avif": true,
+      "alpha": true,
+      "anchor": "bottom",
+      "alt": "A heap of craggy golden popcorn chicken with fried basil leaves and sliced red chili"
+    },
+    {
+      "name": "egg-waffle",
+      "master": "generated/egg-waffle",
+      "ratio": "3:2",
+      "width": 1440,
+      "widths": [
+        240,
+        480,
+        820,
+        1440
+      ],
+      "avif": true,
+      "alpha": true,
+      "anchor": "bottom",
+      "alt": "A folded golden egg waffle with round hollow bubbles"
+    },
+    {
+      "name": "mochi",
+      "master": "generated/mochi",
+      "ratio": "3:2",
+      "width": 1440,
+      "widths": [
+        240,
+        480,
+        820,
+        1440
+      ],
+      "avif": true,
+      "alpha": true,
+      "anchor": "bottom",
+      "alt": "Three mochi: a white one torn open on black sesame, one rolled in peanut, one violet taro"
+    },
+    {
+      "name": "sweet-potato-fries",
+      "master": "generated/sweet-potato-fries",
+      "ratio": "3:2",
+      "width": 1440,
+      "widths": [
+        240,
+        480,
+        820,
+        1440
+      ],
+      "avif": true,
+      "alpha": true,
+      "anchor": "bottom",
+      "alt": "A heap of thick sweet potato fries dusted with red plum powder"
+    },
+    {
+      "name": "shop",
+      "master": "generated/shop",
+      "ratio": "3:2",
+      "width": 1920,
+      "widths": [
+        640,
+        1080,
+        1920
+      ],
+      "avif": true,
+      "position": "centre",
+      "alt": "The shop at dusk: a glass front, a dark counter and a glowing lavender wall with a row of drinks on a shelf"
+    },
+    {
+      "name": "rolling",
+      "master": "generated/rolling",
+      "ratio": "4:5",
+      "width": 1440,
+      "widths": [
+        480,
+        860,
+        1440
+      ],
+      "avif": true,
+      "position": "centre",
+      "alt": "Freshly rolled brown sugar tapioca balls dusted with starch, with the dough log behind them"
+    },
+    {
+      "name": "share",
+      "master": "generated/share",
+      "ratio": "40:21",
+      "width": 1200,
+      "position": "centre",
+      "widths": [],
+      "alt": "A tall clear cup of brown sugar milk on a lilac light, its name in large letters on both sides, and loose tapioca pearls at its foot"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "bubbletea-pearltheory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pearl Theory, \"Loose pearls\": a premium bubble tea shop starter (Irvine, California) for the Restaurant & Ordering Engine. Fictional demonstration business.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:demo": "vite build --mode demo",
+    "build:preview": "vite build --mode preview",
+    "serve:demo": "vite preview --mode demo",
+    "typecheck": "tsc -p tsconfig.json",
+    "verify-engine": "node scripts/verify-engine.mjs",
+    "check:secrets": "node scripts/check-secrets.mjs",
+    "snapshot-fixture": "node scripts/snapshot-fixture.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/m-plus-rounded-1c": "5.3.1",
+    "@profitstudio/restaurant-engine": "1.0.0-beta.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "6.0.3",
+    "vite": "8.4.1"
+  }
+}

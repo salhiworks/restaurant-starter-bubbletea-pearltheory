@@ -1,0 +1,28 @@
+{
+  "items": {
+    "Brown sugar": "photos/brown-sugar-milk.png",
+    "Brown sugar oolong": "photos/brown-sugar-oolong.png",
+    "Brown sugar cocoa": "photos/brown-sugar-cocoa.png",
+    "Pearl milk tea": "photos/pearl-milk-tea.png",
+    "Jasmine milk tea": "photos/jasmine-milk-tea.png",
+    "Roasted oolong": "photos/roasted-oolong-milk-tea.png",
+    "Thai tea": "photos/thai-tea.png",
+    "Passion fruit": "photos/passion-fruit-green.png",
+    "Peach oolong": "photos/peach-oolong.png",
+    "Pink grapefruit": "photos/grapefruit-green.png",
+    "Winter melon": "photos/winter-melon-lemon.png",
+    "Berry matcha": "photos/berry-matcha.png",
+    "Matcha milk": "photos/matcha-milk.png",
+    "Taro milk": "photos/taro-milk.png",
+    "Cheese foam black": "photos/cheese-black.png",
+    "Cheese foam jasmine": "photos/cheese-jasmine.png",
+    "Cheese foam strawberry": "photos/cheese-strawberry.png",
+    "Mango slush": "photos/mango-slush.png",
+    "Watermelon slush": "photos/watermelon-slush.png",
+    "Kumquat lime slush": "photos/kumquat-lime-slush.png",
+    "Popcorn chicken": "photos/popcorn-chicken.png",
+    "Egg waffle": "photos/egg-waffle.png",
+    "Mochi trio": "photos/mochi.png",
+    "Sweet potato fries": "photos/sweet-potato-fries.png"
+  }
+}
