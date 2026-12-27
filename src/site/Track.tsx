@@ -8,7 +8,7 @@ import { client, demo, isSimulated } from '../lib/engine';
 import { money, phone, timeIn } from '../lib/format';
 import { itemImage } from '../lib/images';
 import { halves, wordWidth } from '../lib/lettering';
-import { Link } from '../lib/router';
+import { Link, onNavigate } from '../lib/router';
 import { menu, myOrders } from '../lib/store';
 import { BillLines } from './Checkout';
 import { Cut, isOwnCup } from './Cup';
@@ -41,7 +41,8 @@ const deviceTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
 function useTz() { const { ordering, menu: m } = useReadable(menu); return ordering?.timeZone ?? m?.timeZone ?? deviceTz; }
 function useToken() {
   const [token, set] = useState(() => readTrackingToken(location.hash));
-  useEffect(() => { const on = () => set(readTrackingToken(location.hash)); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  // The website's own links change the address without a hashchange: listen to both.
+  useEffect(() => { const on = () => set(readTrackingToken(location.hash)); const off = onNavigate(on); window.addEventListener('hashchange', on); return () => { off(); window.removeEventListener('hashchange', on); }; }, []);
   return token;
 }
 /** Follows the order; in a demo, refreshes as soon as the dashboard (this tab or another) changes it. */
@@ -75,7 +76,7 @@ function Following({ placed = false }: { placed?: boolean }) {
   const drink = o.lines.map((l) => { const i = byName(m, l.name); return i ? itemImage(i) : null; }).find((p) => isOwnCup(p)) ?? FIRST;
   return (
     <div className="track">
-      <Filling word={placed && o.status === 'received' ? 'Order placed' : SAY[o.status]} full={bad ? 0 : FULL[o.status] ?? 0} path={drink}>
+      <Filling word={placed && o.status === 'received' ? 'Order placed' : o.method === 'delivery' && o.status === 'ready' ? 'Ready to go' : SAY[o.status]} full={bad ? 0 : FULL[o.status] ?? 0} path={drink}>
         <p className="track-now" role="status" aria-live="polite">
           <strong>{STATUS[o.status]}</strong>{bad && o.reason && REASON[o.reason] ? `. ${REASON[o.reason]}` : '.'}
           {open && <> {!o.asap ? 'Scheduled for' : o.method === 'pickup' ? 'Ready around' : 'With you around'} <span className="fig">{timeIn(o.estimatedReadyAt, tz, !o.asap)}</span>.</>}
